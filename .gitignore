@@ -1,0 +1,12 @@
+
+# Proteção local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+.mcp.json
+node_modules/
+
