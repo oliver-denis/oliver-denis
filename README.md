@@ -7,29 +7,36 @@
   <a href="https://denisalbuquerque.pages.dev/contato/"><img src="https://img.shields.io/badge/Fale%20comigo-125545?style=for-the-badge&logo=whatsapp&logoColor=white" height="32" alt="Fale comigo pelo WhatsApp"></a>
 </p>
 
-Sou **Denis Albuquerque**, desenvolvedor e gestor de tráfego pago. Crio sistemas de vendas, agentes de IA para WhatsApp e sites que conectam campanhas ao atendimento comercial.
+Sou **Denis Albuquerque**, Desenvolvedor de Soluções Digitais | IA, Automação, Sistemas , Gestão Tráfego Pago e  Marketing
 
-Quando alguém clica em um anúncio, quero que o vendedor já saiba qual produto despertou o interesse, o que o cliente perguntou e qual é o próximo passo.
+Desenvolvo soluções digitais que conectam inteligência artificial, automação de processos, sistemas e estratégias de marketing para resolver problemas reais de negócios.
 
-## 🛏️ Projetos em destaque · Ortobom
+Meu foco é transformar oportunidades comerciais em processos inteligentes: desde a captação de um lead por meio de anúncios até o atendimento automatizado, qualificação e encaminhamento para a equipe de vendas.
 
-### 🤖 Agente de IA para WhatsApp · Ortobom Outlet
+Busco criar soluções que não apenas funcionem, mas que gerem eficiência operacional, melhorem a experiência do cliente e contribuam para os resultados comerciais.
+🛏️ Projetos em destaque · Ortobom 
 
-Desenvolvi um agente que identifica o que o cliente procura, consulta o catálogo e encaminha a conversa ao vendedor. Se a pessoa já pediu um colchão queen, por exemplo, o agente usa essa informação na busca e no repasse à equipe.
+🤖 Agente de IA para WhatsApp
 
-**WhatsApp Cloud API · n8n · Supabase**　
+Desenvolvimento de um agente de inteligência artificial para atendimento comercial via WhatsApp, capaz de compreender as necessidades dos clientes, identificar produtos de interesse, consultar um catálogo integrado e realizar a triagem antes de encaminhar a conversa ao vendedor.
 
-### 🧾 Sistema de pedidos · São José dos Pinhais
+O agente utiliza o contexto da conversa para tornar o atendimento mais natural e evitar perguntas repetitivas, entregando ao vendedor informações relevantes sobre o cliente e sua intenção de compra.
 
-Criei um aplicativo para Windows que reúne cadastro de clientes, busca de produtos e emissão de pedidos em PDF. A equipe pode reimprimir um pedido e consultar quem fez cada alteração no histórico.
+Tecnologias: WhatsApp Cloud API · n8n · Supabase · Inteligência Artificial
 
-**Electron · React · TypeScript**　
+🧾 Sistema de gestão de pedidos · São José dos Pinhais
 
-### 📊 Painel de vendas · São José dos Pinhais
+Desenvolvimento de uma aplicação desktop para Windows voltada à gestão de pedidos e clientes.
 
-Desenvolvi um painel para comparar vendas, pedidos e ticket médio por período, loja e vendedor. A equipe consegue identificar, por exemplo, se o faturamento cresceu porque entraram mais pedidos ou porque o valor médio de cada venda aumentou.
+O sistema reúne cadastro de clientes, consulta de produtos, geração de pedidos em PDF, possibilidade de reimpressão e histórico de alterações, permitindo maior organização e rastreabilidade das operações comerciais.
 
+Tecnologias: Electron · React · TypeScript
 
+📊 Dashboard de vendas · São José dos Pinhais
+
+Desenvolvimento de um painel de acompanhamento comercial com indicadores de desempenho, permitindo analisar vendas, quantidade de pedidos e ticket médio por período, unidade e vendedor.
+
+A solução facilita a identificação de tendências, comparação de resultados e acompanhamento da performance da equipe comercial.
 
 ## 🚀 Outros projetos
 
