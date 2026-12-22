@@ -17,19 +17,19 @@ Quando alguém clica em um anúncio, quero que o vendedor já saiba qual produto
 
 Desenvolvi um agente que identifica o que o cliente procura, consulta o catálogo e encaminha a conversa ao vendedor. Se a pessoa já pediu um colchão queen, por exemplo, o agente usa essa informação na busca e no repasse à equipe.
 
-**WhatsApp Cloud API · n8n · Supabase**　[Ver o atendimento ↗](https://denisalbuquerque.pages.dev/projetos/ortobom-ia/)
+**WhatsApp Cloud API · n8n · Supabase**　
 
 ### 🧾 Sistema de pedidos · São José dos Pinhais
 
 Criei um aplicativo para Windows que reúne cadastro de clientes, busca de produtos e emissão de pedidos em PDF. A equipe pode reimprimir um pedido e consultar quem fez cada alteração no histórico.
 
-**Electron · React · TypeScript**　[Conhecer o sistema ↗](https://denisalbuquerque.pages.dev/projetos/ortobom-pedidos/)
+**Electron · React · TypeScript**　
 
 ### 📊 Painel de vendas · São José dos Pinhais
 
 Desenvolvi um painel para comparar vendas, pedidos e ticket médio por período, loja e vendedor. A equipe consegue identificar, por exemplo, se o faturamento cresceu porque entraram mais pedidos ou porque o valor médio de cada venda aumentou.
 
-[Explorar o painel ↗](https://denisalbuquerque.pages.dev/projetos/ortobom-dashboard/)
+
 
 ## 🚀 Outros projetos
 
