@@ -14,6 +14,7 @@ Desenvolvo soluções digitais que conectam inteligência artificial, automaçã
 Meu foco é transformar oportunidades comerciais em processos inteligentes: desde a captação de um lead por meio de anúncios até o atendimento automatizado, qualificação e encaminhamento para a equipe de vendas.
 
 Busco criar soluções que não apenas funcionem, mas que gerem eficiência operacional, melhorem a experiência do cliente e contribuam para os resultados comerciais.
+
 🛏️ Projetos em destaque · Ortobom 
 
 🤖 Agente de IA para WhatsApp
@@ -24,7 +25,7 @@ O agente utiliza o contexto da conversa para tornar o atendimento mais natural e
 
 Tecnologias: WhatsApp Cloud API · n8n · Supabase · Inteligência Artificial
 
-🧾 Sistema de gestão de pedidos · São José dos Pinhais
+🧾 Sistema de gestão de pedidos · 
 
 Desenvolvimento de uma aplicação desktop para Windows voltada à gestão de pedidos e clientes.
 
@@ -32,7 +33,7 @@ O sistema reúne cadastro de clientes, consulta de produtos, geração de pedido
 
 Tecnologias: Electron · React · TypeScript
 
-📊 Dashboard de vendas · São José dos Pinhais
+📊 Dashboard de vendas · 
 
 Desenvolvimento de um painel de acompanhamento comercial com indicadores de desempenho, permitindo analisar vendas, quantidade de pedidos e ticket médio por período, unidade e vendedor.
 
